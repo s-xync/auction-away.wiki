@@ -13,3 +13,5 @@
 
 ***
 
+### Use Case Diagram #4
+![Warehouse Employee Use Case Diagram](https://raw.githubusercontent.com/s-xync/auction-away/master/docs/files/WarehouseUseCases.png)
