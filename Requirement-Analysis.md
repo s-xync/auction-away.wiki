@@ -118,6 +118,10 @@ The Data Flow Diagrams for Auction away
 
 ![Data Flow Diagram for Auction Away](https://raw.githubusercontent.com/s-xync/auction-away/master/docs/files/AuctionAwayDataFlowDiagramLevelOne.png)
 
+#### Data Flow Diagram Level 2 
+
+![Data Flow Diagram for Auction Away](https://raw.githubusercontent.com/s-xync/auction-away/master/docs/files/AuctionAwayDataFlowDiagramLevelTwo.png)
+
 
 
 ```
