@@ -74,47 +74,31 @@ Lists a sequence of events that must be completed in the same order for successf
 
 
 ## Use Case Diagrams
-
 The Use Case Diagrams for Auction Away are provided below.
 
-
-![User Use Cases](https://raw.githubusercontent.com/s-xync/auction-away/master/docs/files/UserUseCases.png)
-
+![User Use Case Diagram](https://raw.githubusercontent.com/s-xync/auction-away/master/docs/files/UserUseCases.png)
 ![Bidder Use Case Diagram](https://raw.githubusercontent.com/s-xync/auction-away/master/docs/files/BidderUseCases.png)
 ![Seller Use Case Diagram](https://raw.githubusercontent.com/s-xync/auction-away/master/docs/files/SellerUseCases.png)
-![Warehouse ](https://raw.githubusercontent.com/s-xync/auction-away/master/docs/files/WarehouseUseCases.png)
-
+![Warehouse Use Case Diagram](https://raw.githubusercontent.com/s-xync/auction-away/master/docs/files/WarehouseUseCases.png)
 
 ##  Class Diagram
-
 The Class Diagram for Auction Away
 
 ![Class Diagram for Auction Away](https://raw.githubusercontent.com/s-xync/auction-away/master/docs/files/ClassDiagram.png)
 
-You can delete the current file by clicking the **Remove** button in the file explorer. The file will be moved into the **Trash** folder and automatically deleted after 7 days of inactivity.
-
 ##  Statechange Diagram
-
 The state change diagram for Auction Away.
 
 ![Statechange diagram](https://raw.githubusercontent.com/s-xync/auction-away/master/docs/files/AuctionStateChangeDiagram.png)
 
-
 ## Sequence Diagram
-
 The Sequence diagram for Auction Away
+
 ![Sequence diagram for Auction Away](https://raw.githubusercontent.com/s-xync/auction-away/master/docs/files/AuctionAwaySequenceDiagram.png)
 
-
 ## Activity diagram
-
 The Activity Diagram for Auction away
 
-
 ![Activity Diagram for Auction Away](https://raw.githubusercontent.com/s-xync/auction-away/master/docs/files/AuctionAwayActivityDiagram.png)
-
-
-
-
 
 ```
