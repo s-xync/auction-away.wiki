@@ -76,20 +76,20 @@ Lists a sequence of events that must be completed in the same order for successf
 ## Use Case Diagrams
 The Use Case Diagrams for Auction Away are provided below.
 
-![User Use Case Diagram](https://raw.githubusercontent.com/s-xync/auction-away/master/docs/files/UserUseCases.png)
-![Bidder Use Case Diagram](https://raw.githubusercontent.com/s-xync/auction-away/master/docs/files/BidderUseCases.png)
-![Seller Use Case Diagram](https://raw.githubusercontent.com/s-xync/auction-away/master/docs/files/SellerUseCases.png)
-![Warehouse Use Case Diagram](https://raw.githubusercontent.com/s-xync/auction-away/master/docs/files/WarehouseUseCases.png)
+![User Use Case Diagram](https://raw.githubusercontent.com/s-xync/auction-away/master/docs/files/AuctionAwayUserUseCases.png)
+![Bidder Use Case Diagram](https://raw.githubusercontent.com/s-xync/auction-away/master/docs/files/AuctionAwayBidderUseCases.png)
+![Seller Use Case Diagram](https://raw.githubusercontent.com/s-xync/auction-away/master/docs/files/AuctionAwaySellerUseCases.png)
+![Warehouse Use Case Diagram](https://raw.githubusercontent.com/s-xync/auction-away/master/docs/files/AuctionAwayWarehouseUseCases.png)
 
 ##  Class Diagram
 The Class Diagram for Auction Away
 
-![Class Diagram for Auction Away](https://raw.githubusercontent.com/s-xync/auction-away/master/docs/files/ClassDiagram.png)
+![Class Diagram for Auction Away](https://raw.githubusercontent.com/s-xync/auction-away/master/docs/files/AuctionAwayClassDiagram.png)
 
 ##  Statechange Diagram
 The state change diagram for Auction Away.
 
-![Statechange diagram](https://raw.githubusercontent.com/s-xync/auction-away/master/docs/files/AuctionStateChangeDiagram.png)
+![Statechange diagram](https://raw.githubusercontent.com/s-xync/auction-away/master/docs/files/AuctionAwayStateChangeDiagram.png)
 
 ## Sequence Diagram
 The Sequence diagram for Auction Away
@@ -100,5 +100,24 @@ The Sequence diagram for Auction Away
 The Activity Diagram for Auction away
 
 ![Activity Diagram for Auction Away](https://raw.githubusercontent.com/s-xync/auction-away/master/docs/files/AuctionAwayActivityDiagram.png)
+
+
+
+## Entity-Relationship diagram
+The Entity-Relationship Diagram for Auction away
+
+![ER Diagram for Auction Away](https://raw.githubusercontent.com/s-xync/auction-away/master/docs/files/AuctionAwayEntityRelationshipDigram.png)
+
+## Data Flow Diagram
+The Data Flow Diagrams for Auction away
+#### Data Flow Diagram Level 0 
+
+![Data Flow Diagram for Auction Away](https://raw.githubusercontent.com/s-xync/auction-away/master/docs/files/AuctionAwayDataFlowDiagramLevelZero.png)
+
+#### Data Flow Diagram Level 1 
+
+![Data Flow Diagram for Auction Away](https://raw.githubusercontent.com/s-xync/auction-away/master/docs/files/AuctionAwayDataFlowDiagramLevelOne.png)
+
+
 
 ```
