@@ -122,6 +122,10 @@ The Data Flow Diagrams for Auction away
 
 ![Data Flow Diagram for Auction Away](https://raw.githubusercontent.com/s-xync/auction-away/master/docs/files/AuctionAwayDataFlowDiagramLevelTwo.png)
 
+## Collaboration diagram
+The Collaboration Diagram for Auction away
+
+![Collaboration Diagram for Auction Away](https://raw.githubusercontent.com/s-xync/auction-away/master/docs/files/AuctionAwayCollaborationDiagram.png)
 
 
 ```
