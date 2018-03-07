@@ -6,3 +6,8 @@ The below document contains a host of system design documents made during the de
 The Architectural Context Diagram for Auction Away is provided below.
 
 ![Architectural Context Diagram](https://raw.githubusercontent.com/s-xync/auction-away/master/docs/files/AuctionAwayArchitecturalContext.png)
+
+## Component Structure Diagram
+The Component structure Diagram for Auction Away is provided below.
+
+![Architectural Context Diagram](https://raw.githubusercontent.com/s-xync/auction-away/master/docs/files/AuctionAwayComponentStructure.png)
