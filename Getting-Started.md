@@ -9,7 +9,7 @@ To get started,
 ---
 Now that you are done with setting up the system,  
 * Start the **mongoDB** by using the command `sudo service mongod start` in a console.  
-* Go to [Auction  Away Releases](https://github.com/s-xync/auction-away/releases) and choose the release you want and copy the address to the tar file.
+* Go to [Auction  Away Releases](https://github.com/s-xync/auction-away/releases) and choose the release you want and copy the address to the tar file.  
 * Assume the link looks something like this `https://github.com/s-xync/auction-away/archive/v1.0.2.tar.gz`  
 * Download the file using `wget https://github.com/s-xync/auction-away/archive/v1.0.2.tar.gz`  
 * Now open a terminal and unzip the file using `tar xvzf v1.0.2.tar.gz`  
