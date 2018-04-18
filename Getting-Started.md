@@ -9,7 +9,7 @@ To get started,
 ---
 Now that you are done with setting up the system,  
 * Start the **mongoDB** by using the command `sudo service mongod start` in a console.  
-* Download the stable branch from the repository and unzip it.  
+* Download the **stable branch** from the repository and unzip it.  
 * Now open a console in the unzipped folder.
 * Run the command `npm install` to install all the node module dependencies for the project. This may take some time depending on the speed of your internet connection.  
 * After that, run the command `npm start` and head on over to *localhost:3000* or any other *host:port*.  
