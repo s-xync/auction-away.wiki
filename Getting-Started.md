@@ -9,8 +9,11 @@ To get started,
 ---
 Now that you are done with setting up the system,  
 * Start the **mongoDB** by using the command `sudo service mongod start` in a console.  
-* Download the stable branch from the repository and unzip it.  
-* Now open a console in the unzipped folder.
+* Go to [Auction  Away Releases](https://github.com/s-xync/auction-away/releases) and choose the release you want and copy the address to the tar file.
+* Assume the link looks something like this `https://github.com/s-xync/auction-away/archive/v1.0.2.tar.gz`  
+* Download the file using `wget https://github.com/s-xync/auction-away/archive/v1.0.2.tar.gz`  
+* Now open a terminal and unzip the file using `tar xvzf v1.0.2.tar.gz`  
+* Enter the file unzipped file using `cd auction-away-1.0.2`  
 * Run the command `npm install` to install all the node module dependencies for the project. This may take some time depending on the speed of your internet connection.  
 * After that, run the command `npm start` and head on over to *localhost:3000* or any other *host:port*.  
 
