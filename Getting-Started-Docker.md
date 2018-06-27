@@ -6,7 +6,7 @@
 
 * nginx container will act as reverse proxy so that, we can send traffic to both of our auction-away containers using round robin algorithm.  
 
-* mongodb container will have a persisted storage on the container host so that, when and if a mongodb container goes down, we will have a backup and also, when spinning up new container of mongodb it will use the persisted to get started.  
+* mongodb container will have a persisted storage on the container host so that, when and if a mongodb container goes down, we will have a backup and also, when spinning up new container of mongodb it will use the persisted data to get started.  
 
 To get started,  
 
