@@ -13,7 +13,7 @@ Now that you are done with setting up the system,
 * Assume the link looks something like this `https://github.com/s-xync/auction-away/archive/v1.0.2.tar.gz`  
 * Download the file using `wget https://github.com/s-xync/auction-away/archive/v1.0.2.tar.gz`  
 * Now open a terminal and unzip the file using `tar xvzf v1.0.2.tar.gz`  
-* Enter the file unzipped file using `cd auction-away-1.0.2`  
+* Enter the unzipped directory using `cd auction-away-1.0.2`  
 * Run the command `npm install` to install all the node module dependencies for the project. This may take some time depending on the speed of your internet connection.  
 * After that, run the command `npm start` and head on over to *localhost:3000* or any other *host:port*.  
 
